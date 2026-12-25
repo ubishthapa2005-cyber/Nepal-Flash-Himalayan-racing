@@ -1,0 +1,6 @@
+{
+  "name": "Nepal Rush: Himalayan Racing",
+  "description": "A 3D arcade racing game set across the scenic Himalayan circuits of Nepal with stylized Nepalese vehicles, drift-boost physics, power-ups, and AI racers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
